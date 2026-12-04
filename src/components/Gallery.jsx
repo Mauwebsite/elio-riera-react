@@ -36,7 +36,7 @@ export default function Gallery() {
           >
             <figure className="gallery-item">
               <a
-                href="/assets/gallery/IMG_6381.webp"
+                href="./assets/gallery/IMG_6381.webp"
                 data-gallery="0"
                 aria-label="Ampliar foto 1: Encuentro de Elio Riera con Alberto Fujimori"
                 onClick={(event) => {
@@ -45,7 +45,7 @@ export default function Gallery() {
                 }}
               >
                 <img
-                  src="/assets/gallery/IMG_6381.webp"
+                  src="./assets/gallery/IMG_6381.webp"
                   alt="Encuentro de Elio Riera con Alberto Fujimori"
                   width="1173"
                   height="682"
@@ -69,7 +69,7 @@ export default function Gallery() {
             </figure>
             <figure className="gallery-item">
               <a
-                href="/assets/gallery/foto-1.webp"
+                href="./assets/gallery/foto-1.webp"
                 data-gallery="1"
                 aria-label="Ampliar foto 2: Elio Riera durante una intervención profesional"
                 onClick={(event) => {
@@ -78,7 +78,7 @@ export default function Gallery() {
                 }}
               >
                 <img
-                  src="/assets/gallery/foto-1.webp"
+                  src="./assets/gallery/foto-1.webp"
                   alt="Elio Riera durante una intervención profesional"
                   width="1400"
                   height="788"
@@ -102,7 +102,7 @@ export default function Gallery() {
             </figure>
             <figure className="gallery-item">
               <a
-                href="/assets/gallery/interv.webp"
+                href="./assets/gallery/interv.webp"
                 data-gallery="2"
                 aria-label="Ampliar foto 3: Elio Riera en una exposición ante el público"
                 onClick={(event) => {
@@ -111,7 +111,7 @@ export default function Gallery() {
                 }}
               >
                 <img
-                  src="/assets/gallery/interv.webp"
+                  src="./assets/gallery/interv.webp"
                   alt="Elio Riera en una exposición ante el público"
                   width="786"
                   height="576"
@@ -135,7 +135,7 @@ export default function Gallery() {
             </figure>
             <figure className="gallery-item">
               <a
-                href="/assets/gallery/IMG_6382.webp"
+                href="./assets/gallery/IMG_6382.webp"
                 data-gallery="3"
                 aria-label="Ampliar foto 4: Fotografía de archivo de Elio Riera con Alberto Fujimori"
                 onClick={(event) => {
@@ -144,7 +144,7 @@ export default function Gallery() {
                 }}
               >
                 <img
-                  src="/assets/gallery/IMG_6382.webp"
+                  src="./assets/gallery/IMG_6382.webp"
                   alt="Fotografía de archivo de Elio Riera con Alberto Fujimori"
                   width="1280"
                   height="720"
@@ -168,7 +168,7 @@ export default function Gallery() {
             </figure>
             <figure className="gallery-item">
               <a
-                href="/assets/gallery/foto-2.webp"
+                href="./assets/gallery/foto-2.webp"
                 data-gallery="4"
                 aria-label="Ampliar foto 5: Elio Riera durante una exposición"
                 onClick={(event) => {
@@ -177,7 +177,7 @@ export default function Gallery() {
                 }}
               >
                 <img
-                  src="/assets/gallery/foto-2.webp"
+                  src="./assets/gallery/foto-2.webp"
                   alt="Elio Riera durante una exposición"
                   width="1400"
                   height="788"
@@ -201,7 +201,7 @@ export default function Gallery() {
             </figure>
             <figure className="gallery-item">
               <a
-                href="/assets/gallery/IMG_5116-3.webp"
+                href="./assets/gallery/IMG_5116-3.webp"
                 data-gallery="5"
                 aria-label="Ampliar foto 6: Elio Riera durante una conferencia en el Colegio de Abogados de Lima"
                 onClick={(event) => {
@@ -210,7 +210,7 @@ export default function Gallery() {
                 }}
               >
                 <img
-                  src="/assets/gallery/IMG_5116-3.webp"
+                  src="./assets/gallery/IMG_5116-3.webp"
                   alt="Elio Riera durante una conferencia en el Colegio de Abogados de Lima"
                   width="1400"
                   height="1050"

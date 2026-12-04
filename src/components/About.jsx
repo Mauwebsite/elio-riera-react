@@ -9,7 +9,7 @@ export default function About() {
         <div className="wrap about-grid" id="equipo">
           <div className="about-photo" data-reveal>
             <img
-              src="/assets/trayectoria.webp"
+              src="./assets/trayectoria.webp"
               alt="Elio Riera durante una intervención profesional"
               width="600"
               height="600"

@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="wrap footer-main">
           <a href="#inicio" className="brand">
             <img
-              src="/assets/logo.png"
+              src="./assets/logo.png"
               alt="Elio Riera Garro"
               width="264"
               height="72"

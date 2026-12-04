@@ -35,7 +35,7 @@ export default function News() {
               rel="noopener noreferrer"
             >
               <img
-                src="/assets/academico.webp"
+                src="./assets/academico.webp"
                 alt="Elio Riera en una actividad académica"
                 width="1024"
                 height="751"

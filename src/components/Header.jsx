@@ -22,7 +22,7 @@ export default function Header() {
         <div className="nav wrap">
           <a className="brand" href="#inicio" aria-label="Elio Riera, inicio">
             <img
-              src="/assets/logo.png"
+              src="./assets/logo.png"
               alt="Elio Riera Garro"
               width="264"
               height="72"

@@ -18,7 +18,7 @@ export default function Clients() {
           <ul className="clients-grid">
             <li>
               <img
-                src="/assets/clients/logo-perumin-alati.png"
+                src="./assets/clients/logo-perumin-alati.png"
                 alt="Mining Alati"
                 width="200"
                 height="46"
@@ -27,7 +27,7 @@ export default function Clients() {
             </li>
             <li>
               <img
-                src="/assets/clients/petcenter.png"
+                src="./assets/clients/petcenter.png"
                 alt="Pet Center"
                 width="200"
                 height="46"
@@ -36,7 +36,7 @@ export default function Clients() {
             </li>
             <li>
               <img
-                src="/assets/clients/tecnamaq.png"
+                src="./assets/clients/tecnamaq.png"
                 alt="Tecnmaq"
                 width="200"
                 height="46"
@@ -45,7 +45,7 @@ export default function Clients() {
             </li>
             <li>
               <img
-                src="/assets/clients/trepgosac.png"
+                src="./assets/clients/trepgosac.png"
                 alt="Trepgo S.A.C."
                 width="200"
                 height="46"
@@ -54,7 +54,7 @@ export default function Clients() {
             </li>
             <li>
               <img
-                src="/assets/clients/vyd-innova.png"
+                src="./assets/clients/vyd-innova.png"
                 alt="V&D Innova"
                 width="200"
                 height="46"
@@ -63,7 +63,7 @@ export default function Clients() {
             </li>
             <li>
               <img
-                src="/assets/clients/gruas-y-auxilios.png"
+                src="./assets/clients/gruas-y-auxilios.png"
                 alt="Grúas & Auxilios"
                 width="200"
                 height="46"
@@ -72,7 +72,7 @@ export default function Clients() {
             </li>
             <li>
               <img
-                src="/assets/clients/vice-sac.png"
+                src="./assets/clients/vice-sac.png"
                 alt="Estación de Servicios Vice S.A.C."
                 width="200"
                 height="46"
@@ -81,7 +81,7 @@ export default function Clients() {
             </li>
             <li>
               <img
-                src="/assets/clients/mowa.png"
+                src="./assets/clients/mowa.png"
                 alt="Mowa"
                 width="200"
                 height="46"

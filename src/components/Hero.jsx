@@ -67,7 +67,7 @@ export default function Hero() {
             <div className="portrait-frame">
               <img
                 className="portrait"
-                src="/assets/hero.webp"
+                src="./assets/hero.webp"
                 alt="Elio Riera Garro, abogado penalista"
                 width="1024"
                 height="1280"

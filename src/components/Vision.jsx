@@ -13,7 +13,7 @@ export default function Vision() {
         <div className="vision-grid wrap">
           <img
             className="vision-portrait"
-            src="/assets/vision.webp"
+            src="./assets/vision.webp"
             alt="Retrato de Elio Riera Garro con traje y medalla"
             width="800"
             height="1000"
